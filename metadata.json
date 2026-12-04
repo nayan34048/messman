@@ -1,0 +1,6 @@
+{
+  "name": "Mess Manager — মেস ম্যানেজার",
+  "description": "ব্যাচেলর মেসের মিল, বাজার, জমা ও মাসিক হিসাব ব্যবস্থাপনার সম্পূর্ণ বাংলা ওয়েব অ্যাপ্লিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
